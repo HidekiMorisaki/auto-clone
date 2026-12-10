@@ -1,0 +1,12 @@
+﻿[
+  {
+    "Url": "https://github.com/HidekiMorisaki/auto-clone.git",
+    "Branch": "main",
+    "Folder": "auto-clone"
+  },
+  {
+    "Url": "https://github.com/data-goblin/claude-code-filetree.git",
+    "Branch": "main",
+    "Folder": "claude-code-filetree"
+  }
+]
