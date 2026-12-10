@@ -5,8 +5,8 @@
     "Folder": "auto-clone"
   },
   {
-    "Url": "https://github.com/data-goblin/claude-code-filetree.git",
+    "Url": "https://github.com/HidekiMorisaki/sample.git",
     "Branch": "main",
-    "Folder": "claude-code-filetree"
+    "Folder": "sample"
   }
 ]
